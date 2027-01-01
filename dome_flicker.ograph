@@ -1,0 +1,687 @@
+[orb_resource type="GraphScript" format=3]
+
+[resource]
+functions = [{
+"frames": [],
+"name": "_start",
+"steps": [{
+"id": 1,
+"kind": "entry",
+"parameters": {},
+"position": Vector2(0, 0)
+}, {
+"id": 2,
+"kind": "query_method",
+"parameters": {
+&"class": "Entity3D",
+&"method": "get_children"
+},
+"position": Vector2(300, 170)
+}, {
+"id": 3,
+"kind": "each",
+"parameters": {},
+"position": Vector2(300, 0)
+}, {
+"id": 4,
+"kind": "set_local",
+"parameters": {
+&"name": "item"
+},
+"position": Vector2(600, 0)
+}, {
+"id": 5,
+"kind": "local",
+"parameters": {
+&"name": "item"
+},
+"position": Vector2(900, 170)
+}, {
+"id": 6,
+"kind": "set_local",
+"parameters": {
+&"name": "light"
+},
+"position": Vector2(900, 0)
+}, {
+"id": 7,
+"kind": "get",
+"parameters": {
+&"name": "lights"
+},
+"position": Vector2(1200, 340)
+}, {
+"id": 8,
+"kind": "local",
+"parameters": {
+&"name": "light"
+},
+"position": Vector2(1200, 170)
+}, {
+"id": 9,
+"kind": "call_builtin",
+"parameters": {
+&"type": "Array",
+&"method": "append"
+},
+"position": Vector2(1200, 0)
+}, {
+"id": 10,
+"kind": "get",
+"parameters": {
+&"name": "strengths"
+},
+"position": Vector2(1500, 510)
+}, {
+"id": 11,
+"kind": "local",
+"parameters": {
+&"name": "light"
+},
+"position": Vector2(1500, 340)
+}, {
+"id": 12,
+"kind": "get_property",
+"parameters": {
+&"class": "OmniLight3D",
+&"property": "light_energy"
+},
+"position": Vector2(1500, 170)
+}, {
+"id": 13,
+"kind": "call_builtin",
+"parameters": {
+&"type": "Array",
+&"method": "append"
+},
+"position": Vector2(1500, 0)
+}],
+"wires": [[2, 0, 3, 1], [1, 0, 3, 0], [3, 2, 4, 1], [3, 0, 4, 0], [5, 0, 6, 1], [4, 0, 6, 0], [7, 0, 9, 1], [8, 0, 9, 2], [6, 0, 9, 0], [11, 0, 12, 0], [10, 0, 13, 1], [12, 0, 13, 2], [9, 0, 13, 0]]
+}, {
+"frames": [],
+"name": "_frame",
+"steps": [{
+"id": 1,
+"kind": "entry",
+"parameters": {
+&"arguments": [{
+&"name": "delta",
+&"type": 3
+}]
+},
+"position": Vector2(0, 0)
+}, {
+"id": 2,
+"kind": "set",
+"parameters": {
+&"name": "clock",
+&"operator": "+"
+},
+"position": Vector2(300, 0)
+}, {
+"id": 3,
+"kind": "constant",
+"parameters": {
+&"value": "cuts"
+},
+"position": Vector2(600, 340)
+}, {
+"id": 4,
+"kind": "query_method",
+"parameters": {
+&"class": "Entity3D",
+&"method": "get_meta"
+},
+"position": Vector2(600, 170)
+}, {
+"id": 5,
+"kind": "set_local",
+"parameters": {
+&"name": "cuts"
+},
+"position": Vector2(600, 0)
+}, {
+"id": 6,
+"kind": "constant",
+"parameters": {
+&"value": "waver"
+},
+"position": Vector2(900, 340)
+}, {
+"id": 7,
+"kind": "query_method",
+"parameters": {
+&"class": "Entity3D",
+&"method": "get_meta"
+},
+"position": Vector2(900, 170)
+}, {
+"id": 8,
+"kind": "set_local",
+"parameters": {
+&"name": "waver"
+},
+"position": Vector2(900, 0)
+}, {
+"id": 9,
+"kind": "get",
+"parameters": {
+&"name": "lights"
+},
+"position": Vector2(1200, 850)
+}, {
+"id": 10,
+"kind": "get",
+"parameters": {
+&"name": "lights"
+},
+"position": Vector2(0, 170)
+}, {
+"id": 11,
+"kind": "query_builtin",
+"parameters": {
+&"type": "Array",
+&"method": "size"
+},
+"position": Vector2(1200, 680)
+}, {
+"id": 12,
+"kind": "constant",
+"parameters": {
+&"value": 0
+},
+"position": Vector2(1200, 510)
+}, {
+"id": 13,
+"kind": "constant",
+"parameters": {
+&"value": 1
+},
+"position": Vector2(1200, 340)
+}, {
+"id": 14,
+"kind": "operator",
+"parameters": {
+&"operator": "-"
+},
+"position": Vector2(1200, 170)
+}, {
+"id": 15,
+"kind": "count_loop",
+"parameters": {},
+"position": Vector2(1200, 0)
+}, {
+"id": 16,
+"kind": "set_local",
+"parameters": {
+&"name": "i"
+},
+"position": Vector2(1500, 0)
+}, {
+"id": 17,
+"kind": "get",
+"parameters": {
+&"name": "lights"
+},
+"position": Vector2(1800, 510)
+}, {
+"id": 18,
+"kind": "local",
+"parameters": {
+&"name": "i"
+},
+"position": Vector2(1800, 340)
+}, {
+"id": 19,
+"kind": "query_builtin",
+"parameters": {
+&"type": "Array",
+&"method": "get"
+},
+"position": Vector2(1800, 170)
+}, {
+"id": 20,
+"kind": "set_local",
+"parameters": {
+&"name": "light"
+},
+"position": Vector2(1800, 0)
+}, {
+"id": 21,
+"kind": "get",
+"parameters": {
+&"name": "strengths"
+},
+"position": Vector2(2100, 510)
+}, {
+"id": 22,
+"kind": "local",
+"parameters": {
+&"name": "i"
+},
+"position": Vector2(2100, 340)
+}, {
+"id": 23,
+"kind": "query_builtin",
+"parameters": {
+&"type": "Array",
+&"method": "get"
+},
+"position": Vector2(2100, 170)
+}, {
+"id": 24,
+"kind": "set_local",
+"parameters": {
+&"name": "strength"
+},
+"position": Vector2(2100, 0)
+}, {
+"id": 25,
+"kind": "local",
+"parameters": {
+&"name": "i"
+},
+"position": Vector2(2400, 510)
+}, {
+"id": 26,
+"kind": "constant",
+"parameters": {
+&"value": 2.17
+},
+"position": Vector2(2400, 340)
+}, {
+"id": 27,
+"kind": "operator",
+"parameters": {
+&"operator": "*"
+},
+"position": Vector2(2400, 170)
+}, {
+"id": 28,
+"kind": "set_local",
+"parameters": {
+&"name": "phase"
+},
+"position": Vector2(2400, 0)
+}, {
+"id": 29,
+"kind": "local",
+"parameters": {
+&"name": "strength"
+},
+"position": Vector2(2700, 3740)
+}, {
+"id": 30,
+"kind": "constant",
+"parameters": {
+&"value": 1.0
+},
+"position": Vector2(2700, 3570)
+}, {
+"id": 31,
+"kind": "local",
+"parameters": {
+&"name": "waver"
+},
+"position": Vector2(2700, 3400)
+}, {
+"id": 32,
+"kind": "get",
+"parameters": {
+&"name": "clock"
+},
+"position": Vector2(2700, 3230)
+}, {
+"id": 33,
+"kind": "constant",
+"parameters": {
+&"value": 11.0
+},
+"position": Vector2(2700, 3060)
+}, {
+"id": 34,
+"kind": "operator",
+"parameters": {
+&"operator": "*"
+},
+"position": Vector2(2700, 2890)
+}, {
+"id": 35,
+"kind": "local",
+"parameters": {
+&"name": "phase"
+},
+"position": Vector2(2700, 2720)
+}, {
+"id": 36,
+"kind": "operator",
+"parameters": {
+&"operator": "+"
+},
+"position": Vector2(2700, 2550)
+}, {
+"id": 37,
+"kind": "query_utility",
+"parameters": {
+&"function": "sin"
+},
+"position": Vector2(2700, 2380)
+}, {
+"id": 38,
+"kind": "operator",
+"parameters": {
+&"operator": "*"
+},
+"position": Vector2(2700, 2210)
+}, {
+"id": 39,
+"kind": "get",
+"parameters": {
+&"name": "clock"
+},
+"position": Vector2(2700, 2040)
+}, {
+"id": 40,
+"kind": "constant",
+"parameters": {
+&"value": 6.3
+},
+"position": Vector2(2700, 1870)
+}, {
+"id": 41,
+"kind": "operator",
+"parameters": {
+&"operator": "*"
+},
+"position": Vector2(2700, 1700)
+}, {
+"id": 42,
+"kind": "local",
+"parameters": {
+&"name": "phase"
+},
+"position": Vector2(2700, 1530)
+}, {
+"id": 43,
+"kind": "constant",
+"parameters": {
+&"value": 3.0
+},
+"position": Vector2(2700, 1360)
+}, {
+"id": 44,
+"kind": "operator",
+"parameters": {
+&"operator": "*"
+},
+"position": Vector2(2700, 1190)
+}, {
+"id": 45,
+"kind": "operator",
+"parameters": {
+&"operator": "+"
+},
+"position": Vector2(2700, 1020)
+}, {
+"id": 46,
+"kind": "query_utility",
+"parameters": {
+&"function": "sin"
+},
+"position": Vector2(2700, 850)
+}, {
+"id": 47,
+"kind": "operator",
+"parameters": {
+&"operator": "*"
+},
+"position": Vector2(2700, 680)
+}, {
+"id": 48,
+"kind": "operator",
+"parameters": {
+&"operator": "+"
+},
+"position": Vector2(2700, 510)
+}, {
+"id": 49,
+"kind": "operator",
+"parameters": {
+&"operator": "*"
+},
+"position": Vector2(2700, 340)
+}, {
+"id": 50,
+"kind": "local",
+"parameters": {
+&"name": "light"
+},
+"position": Vector2(2700, 170)
+}, {
+"id": 51,
+"kind": "set_property",
+"parameters": {
+&"class": "OmniLight3D",
+&"property": "light_energy"
+},
+"position": Vector2(2700, 0)
+}, {
+"id": 52,
+"kind": "local",
+"parameters": {
+&"name": "cuts"
+},
+"position": Vector2(3000, 170)
+}, {
+"id": 53,
+"kind": "branch",
+"parameters": {},
+"position": Vector2(3000, 0)
+}, {
+"id": 54,
+"kind": "get",
+"parameters": {
+&"name": "clock"
+},
+"position": Vector2(3300, 4420)
+}, {
+"id": 55,
+"kind": "constant",
+"parameters": {
+&"value": 1.3
+},
+"position": Vector2(3300, 4250)
+}, {
+"id": 56,
+"kind": "operator",
+"parameters": {
+&"operator": "*"
+},
+"position": Vector2(3300, 4080)
+}, {
+"id": 57,
+"kind": "local",
+"parameters": {
+&"name": "phase"
+},
+"position": Vector2(3300, 3910)
+}, {
+"id": 58,
+"kind": "operator",
+"parameters": {
+&"operator": "+"
+},
+"position": Vector2(3300, 3740)
+}, {
+"id": 59,
+"kind": "query_utility",
+"parameters": {
+&"function": "sin"
+},
+"position": Vector2(3300, 3570)
+}, {
+"id": 60,
+"kind": "get",
+"parameters": {
+&"name": "clock"
+},
+"position": Vector2(3300, 3400)
+}, {
+"id": 61,
+"kind": "constant",
+"parameters": {
+&"value": 3.7
+},
+"position": Vector2(3300, 3230)
+}, {
+"id": 62,
+"kind": "operator",
+"parameters": {
+&"operator": "*"
+},
+"position": Vector2(3300, 3060)
+}, {
+"id": 63,
+"kind": "local",
+"parameters": {
+&"name": "phase"
+},
+"position": Vector2(3300, 2890)
+}, {
+"id": 64,
+"kind": "constant",
+"parameters": {
+&"value": 2.0
+},
+"position": Vector2(3300, 2720)
+}, {
+"id": 65,
+"kind": "operator",
+"parameters": {
+&"operator": "*"
+},
+"position": Vector2(3300, 2550)
+}, {
+"id": 66,
+"kind": "operator",
+"parameters": {
+&"operator": "+"
+},
+"position": Vector2(3300, 2380)
+}, {
+"id": 67,
+"kind": "query_utility",
+"parameters": {
+&"function": "sin"
+},
+"position": Vector2(3300, 2210)
+}, {
+"id": 68,
+"kind": "operator",
+"parameters": {
+&"operator": "*"
+},
+"position": Vector2(3300, 2040)
+}, {
+"id": 69,
+"kind": "constant",
+"parameters": {
+&"value": 0.62
+},
+"position": Vector2(3300, 1870)
+}, {
+"id": 70,
+"kind": "operator",
+"parameters": {
+&"operator": "<"
+},
+"position": Vector2(3300, 1700)
+}, {
+"id": 71,
+"kind": "get",
+"parameters": {
+&"name": "clock"
+},
+"position": Vector2(3300, 1530)
+}, {
+"id": 72,
+"kind": "constant",
+"parameters": {
+&"value": 31.0
+},
+"position": Vector2(3300, 1360)
+}, {
+"id": 73,
+"kind": "operator",
+"parameters": {
+&"operator": "*"
+},
+"position": Vector2(3300, 1190)
+}, {
+"id": 74,
+"kind": "query_utility",
+"parameters": {
+&"function": "sin"
+},
+"position": Vector2(3300, 1020)
+}, {
+"id": 75,
+"kind": "constant",
+"parameters": {
+&"value": 0.4
+},
+"position": Vector2(3300, 850)
+}, {
+"id": 76,
+"kind": "operator",
+"parameters": {
+&"operator": ">"
+},
+"position": Vector2(3300, 680)
+}, {
+"id": 77,
+"kind": "constant",
+"parameters": {
+&"value": true
+},
+"position": Vector2(3300, 510)
+}, {
+"id": 78,
+"kind": "select",
+"parameters": {},
+"position": Vector2(3300, 340)
+}, {
+"id": 79,
+"kind": "local",
+"parameters": {
+&"name": "light"
+},
+"position": Vector2(3300, 170)
+}, {
+"id": 80,
+"kind": "set_property",
+"parameters": {
+&"class": "OmniLight3D",
+&"property": "visible"
+},
+"position": Vector2(3300, 0)
+}],
+"wires": [[1, 1, 2, 1], [1, 0, 2, 0], [3, 0, 4, 1], [4, 0, 5, 1], [2, 0, 5, 0], [6, 0, 7, 1], [7, 0, 8, 1], [5, 0, 8, 0], [9, 0, 11, 0], [11, 0, 14, 0], [13, 0, 14, 1], [12, 0, 15, 1], [14, 0, 15, 2], [8, 0, 15, 0], [15, 2, 16, 1], [15, 0, 16, 0], [17, 0, 19, 0], [18, 0, 19, 1], [19, 0, 20, 1], [16, 0, 20, 0], [21, 0, 23, 0], [22, 0, 23, 1], [23, 0, 24, 1], [20, 0, 24, 0], [25, 0, 27, 0], [26, 0, 27, 1], [27, 0, 28, 1], [24, 0, 28, 0], [32, 0, 34, 0], [33, 0, 34, 1], [34, 0, 36, 0], [35, 0, 36, 1], [36, 0, 37, 0], [31, 0, 38, 0], [37, 0, 38, 1], [39, 0, 41, 0], [40, 0, 41, 1], [42, 0, 44, 0], [43, 0, 44, 1], [41, 0, 45, 0], [44, 0, 45, 1], [45, 0, 46, 0], [38, 0, 47, 0], [46, 0, 47, 1], [30, 0, 48, 0], [47, 0, 48, 1], [29, 0, 49, 0], [48, 0, 49, 1], [50, 0, 51, 1], [49, 0, 51, 2], [28, 0, 51, 0], [52, 0, 53, 1], [51, 0, 53, 0], [54, 0, 56, 0], [55, 0, 56, 1], [56, 0, 58, 0], [57, 0, 58, 1], [58, 0, 59, 0], [60, 0, 62, 0], [61, 0, 62, 1], [63, 0, 65, 0], [64, 0, 65, 1], [62, 0, 66, 0], [65, 0, 66, 1], [66, 0, 67, 0], [59, 0, 68, 0], [67, 0, 68, 1], [68, 0, 70, 0], [69, 0, 70, 1], [71, 0, 73, 0], [72, 0, 73, 1], [73, 0, 74, 0], [74, 0, 76, 0], [75, 0, 76, 1], [70, 0, 78, 0], [77, 0, 78, 1], [76, 0, 78, 2], [79, 0, 80, 1], [78, 0, 80, 2], [53, 0, 80, 0]]
+}]
+variables = [{
+"default": 0.0,
+"exported": false,
+"name": "clock",
+"type": 3
+}, {
+"default": [],
+"exported": false,
+"name": "strengths",
+"type": 28
+}, {
+"default": [],
+"exported": false,
+"name": "lights",
+"type": 28
+}]
+base_type = &"Entity3D"

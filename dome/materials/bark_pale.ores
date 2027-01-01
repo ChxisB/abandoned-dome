@@ -1,0 +1,17 @@
+[orb_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://kit/textures/bark_albedo.png" id="e1"]
+[ext_resource type="Texture2D" path="res://kit/textures/bark_normal.png" id="e2"]
+
+[resource]
+albedo_color = Color(1.9, 1.85, 1.72, 1)
+albedo_texture = ExtResource("e1")
+normal_enabled = true
+normal_texture = ExtResource("e2")
+roughness = 0.9
+uv1_triplanar = true
+uv1_scale = Vector3(0.9, 0.9, 0.9)
+wind = true
+wind_bend = 0.22
+wind_height = 7.0
+wind_sway = 0.16

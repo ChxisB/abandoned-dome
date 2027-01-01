@@ -1,0 +1,21 @@
+[orb_resource type="TreeMesh3D" format=3]
+
+[ext_resource type="Material" path="res://kit/materials/trunk_leafy_b.ores" id="e1"]
+[ext_resource type="Material" path="res://dome/materials/foliage_rust.ores" id="e2"]
+
+[resource]
+seed = 33
+trunk_height = 0.9
+trunk_radius = 0.05
+branches_per_level = 7
+branch_length_ratio = 1.05
+spread = 68.0
+droop = 0.05
+wobble = 0.18
+taper = 0.2
+radial_segments = 5
+length_segments = 4
+leaves_per_branch = 11
+leaf_size = 0.42
+trunk_material = ExtResource("e1")
+leaf_material = ExtResource("e2")

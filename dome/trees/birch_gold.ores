@@ -1,0 +1,21 @@
+[orb_resource type="TreeMesh3D" format=3]
+
+[ext_resource type="Material" path="res://dome/materials/bark_pale.ores" id="e1"]
+[ext_resource type="Material" path="res://dome/materials/foliage_gold.ores" id="e2"]
+
+[resource]
+seed = 27
+trunk_height = 6.5
+trunk_radius = 0.15
+branches_per_level = 9
+branch_length_ratio = 0.52
+spread = 50.0
+droop = 0.16
+wobble = 0.18
+taper = 0.2
+radial_segments = 5
+length_segments = 4
+leaves_per_branch = 13
+leaf_size = 0.6
+trunk_material = ExtResource("e1")
+leaf_material = ExtResource("e2")

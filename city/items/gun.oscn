@@ -1,0 +1,29 @@
+[orb_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://city/meshes/gun.ores" id="e1"]
+[ext_resource type="ArrayMesh" path="res://city/meshes/gun_detail.ores" id="e2"]
+
+[sub_resource type="BoxShape3D" id="s1"]
+size = Vector3(1.2, 1.55, 2.4)
+
+[sub_resource type="BoxShape3D" id="s2"]
+size = Vector3(2.15, 0.5, 2.4)
+
+[node name="gun" type="StaticBody3D"]
+
+[node name="Mesh" type="MeshInstance3D" parent="."]
+mesh = ExtResource("e1")
+visibility_range_end = 130.0
+
+[node name="Detail" type="MeshInstance3D" parent="."]
+mesh = ExtResource("e2")
+visibility_range_end = 40.0
+cast_shadow = 0
+
+[node name="Shape0" type="CollisionShape3D" parent="."]
+shape = SubResource("s1")
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.975, 0)
+
+[node name="Shape1" type="CollisionShape3D" parent="."]
+shape = SubResource("s2")
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.675, 0.25, 0)

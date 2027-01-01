@@ -1,0 +1,36 @@
+[orb_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://city/meshes/truck.ores" id="e1"]
+[ext_resource type="ArrayMesh" path="res://city/meshes/truck_detail.ores" id="e2"]
+
+[sub_resource type="BoxShape3D" id="s1"]
+size = Vector3(5.7, 1.52, 2.32)
+
+[sub_resource type="BoxShape3D" id="s2"]
+size = Vector3(2.9, 1.03, 2.24)
+
+[sub_resource type="BoxShape3D" id="s3"]
+size = Vector3(1.15, 0.66, 2)
+
+[node name="truck" type="StaticBody3D"]
+
+[node name="Mesh" type="MeshInstance3D" parent="."]
+mesh = ExtResource("e1")
+visibility_range_end = 130.0
+
+[node name="Detail" type="MeshInstance3D" parent="."]
+mesh = ExtResource("e2")
+visibility_range_end = 40.0
+cast_shadow = 0
+
+[node name="Shape0" type="CollisionShape3D" parent="."]
+shape = SubResource("s1")
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.05, 0.96, 0)
+
+[node name="Shape1" type="CollisionShape3D" parent="."]
+shape = SubResource("s2")
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.35, 2.235, 0)
+
+[node name="Shape2" type="CollisionShape3D" parent="."]
+shape = SubResource("s3")
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.775, 2.05, 0)

@@ -1,0 +1,22 @@
+[orb_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://city/meshes/motorcycle.ores" id="e1"]
+[ext_resource type="ArrayMesh" path="res://city/meshes/motorcycle_detail.ores" id="e2"]
+
+[sub_resource type="BoxShape3D" id="s1"]
+size = Vector3(2.2, 0.95, 1.58)
+
+[node name="motorcycle" type="StaticBody3D"]
+
+[node name="Mesh" type="MeshInstance3D" parent="."]
+mesh = ExtResource("e1")
+visibility_range_end = 130.0
+
+[node name="Detail" type="MeshInstance3D" parent="."]
+mesh = ExtResource("e2")
+visibility_range_end = 40.0
+cast_shadow = 0
+
+[node name="Shape0" type="CollisionShape3D" parent="."]
+shape = SubResource("s1")
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.575, 0.13)

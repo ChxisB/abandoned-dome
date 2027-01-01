@@ -1,0 +1,19 @@
+[orb_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://kit/textures/leaves_albedo.png" id="e1"]
+
+[resource]
+albedo_texture = ExtResource("e1")
+roughness = 0.8
+transparency = 2
+alpha_scissor_threshold = 0.4
+alpha_antialiasing_mode = 1
+cull_mode = 2
+backlight_enabled = true
+backlight = Color(0.42, 0.34, 0.1, 1)
+weather_enabled = true
+wind = true
+wind_bend = 0.22
+wind_height = 7.0
+wind_sway = 0.16
+wind_flutter = 0.03

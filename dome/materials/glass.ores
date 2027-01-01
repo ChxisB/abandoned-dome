@@ -1,0 +1,9 @@
+[orb_resource type="StandardMaterial3D" format=3]
+
+
+[resource]
+transparency = 1
+albedo_color = Color(0.35, 0.45, 0.45, 0.22)
+roughness = 0.08
+metallic = 0.4
+cull_mode = 2
